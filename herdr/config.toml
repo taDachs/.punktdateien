@@ -2,6 +2,7 @@ onboarding = false
 
 [terminal]
 new_cwd = "follow"
+kitty_graphics = true
 
 [theme]
 auto_switch = true
@@ -113,6 +114,7 @@ type = "plugin_action"
 command = "herdr-nvim-nav.right"
 
 [ui]
+tab_bar_position = "bottom"
 
 # >>> herdr-radar tab-bar block
 tab_bar_right_separator = " · "
@@ -120,9 +122,6 @@ tab_bar_right = [
   { type = 'command', command = 'cat "/home/max/.local/state/herdr/plugins/hhdebb.herdr-radar/tabbar${HERDR_SESSION:+-$HERDR_SESSION}.txt"', interval_seconds = 6, timeout_seconds = 2 },
 ]
 # <<< herdr-radar tab-bar block
-
-# status_indicators = "symbols"
-# agent_panel_sort = "priority"
 
 [ui.toast]
 delivery = "system"
